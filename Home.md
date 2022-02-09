@@ -1,4 +1,6 @@
-# This data-pack brings hypixel bridge to your world! All you need to do is drop it into your data pack folder in a world with a bridge map and run /reload.
+# This data-pack brings hypixel bridge to your world!
+
+All you need to do is drop it into your data pack folder in a world with a bridge map and run /reload.
 
 Make sure to [download](https://www.mediafire.com/folder/5wiz1hmmpajaq/The_Bridge) the current version. Current version: **1.1**
 
