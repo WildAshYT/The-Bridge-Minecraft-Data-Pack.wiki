@@ -60,7 +60,7 @@ Players will be unable to go more than 15 blocks away from this armor stand whil
 ## Start the game:
 If you have auto start on, the game will start a countdown of 60s, as soon as all the teams with team selectors have someone on it.
 
-To manually start the game, you must run `/function bridge:start` which will start the 60s countdown.
+To manually start the game, you must run `/function bridge:start` which will start the 60s countdown.  - Auto start needs to be off.
 
 ## Questions:
 If you have any questions, feel free to ask in our [discord](https://discord.gg/MNnAMGE9UB). You may also create an issue card with your question.
