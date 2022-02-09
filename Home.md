@@ -1,6 +1,6 @@
 # This data-pack brings hypixel bridge to your world!
 
-All you need to do is drop it into your data pack folder in a world with a bridge map and run /reload.
+All you need to do is drop it into your data pack folder in a world with a bridge map and run `/reload`.
 
 Make sure to [download](https://www.mediafire.com/folder/5wiz1hmmpajaq/The_Bridge) the current version. Current version: **1.1**
 
@@ -8,9 +8,9 @@ Link to our Discord for support and more addons: [Discord]( https://discord.gg/M
 
 ### Setup:
 
-Once you see the data pack in /datapack list enabled, you're ready to setup the map. Run /function bridge:setup this will run the setup guide.
+Once you see the data pack in `/datapack list enabled`, you're ready to setup the map.
 
-Setup guide: Please head to the setup guid Wiki page.
+next go to [Setup Guide](https://github.com/WildAshYT/The-Bridge-Minecraft-Data-Pack/wiki/Setup-Guide)
 
 ### Features:
 - Custom bridge length.
@@ -21,7 +21,7 @@ Setup guide: Please head to the setup guid Wiki page.
 - Up to 4 teams (red, yellow, blue, and green) Only 1 Team is needed to play (I don't know what the point is of playing alone, but if you need some friends, join our discord for that 😉)
 - Arrow Return
 - Spectator team
-- Height limit (you can only build up to 6 blocks from the bridge top) *From V1.1.
+- Height limit (you can only build up to 6 blocks from the bridge top) *From V1.1.*
 
 ### Planned:
 * Build limits out to the sides
