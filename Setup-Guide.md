@@ -25,7 +25,7 @@ Please spawn in all the spawn eggs for a team.
 
 
 ## Bridge:
-### When setting up the bridge go down 9 blocks from the top of the bridge. Next you are going to want to break the 2nd block up, along the entire bridge like this:
+** When setting up the bridge go down 9 blocks from the top of the bridge. Next you are going to want to break the 2nd block up, along the entire bridge like this:**
 ![](https://lh5.googleusercontent.com/IyJalbKNdzPQfOd0o_v9uyuOG4ZAPz9_KTLjAi0siywIWTtKBK5WxvaCQ3KqNk_pU6VvGdw8OXqw7tErGpyvWpeFFJFk8nkGrTP3gDwXxKdVsv-wYx3ZdQTOjzm0-jgoQ7zHLedv)
 **Now you want to get out the bridge eggs, for the bridge you want. Next spawn in an armor stand on every air block on the bridge.**
 
@@ -41,11 +41,11 @@ Place the armor stand 1 block under the bottom block of the hole. As shown:
 
 
 ## Team spawns:
-### There should only be one team Spawn. Place it, where you want that team to start and spawn in at. it needs to have a 3x3x3 area, around where you place the armor stand. Not including the ground. (this wont touch the ground!)
+** There should only be one team Spawn. Place it, where you want that team to start and spawn in at. it needs to have a 3x3x3 area, around where you place the armor stand. Not including the ground. (this wont touch the ground!) **
 
 
 ## Team selectors:
-### Place this in the lobby. It will be where players chose there team. 
+**Place this in the lobby. It will be where players chose there team. **
 **Note:** A spectator team selector isn't necessary. Though the spawn is. Anyone not on a team will default to that team. 
 
 
@@ -59,3 +59,6 @@ Players will be unable to go more then 15 blocks away, from this armor stand whi
 If you have auto start on. The game will start a countdown of 60s, as soon as all the teams, with team selectors have someone on it.
 
 To manually start the game, you must run `/function bridge:start` Which will start the 60s countdown.
+
+## Questions:
+If you have any questions, feel free to ask in our [discord](https://discord.gg/MNnAMGE9UB). You may also create an issue card with your question.
