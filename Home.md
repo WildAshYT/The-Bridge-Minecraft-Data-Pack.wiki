@@ -26,7 +26,9 @@ next go to [Setup Guide](https://github.com/WildAshYT/The-Bridge-Minecraft-Data-
 ### Planned:
 * Build limits out to the sides
 * Heart mode. (Currently in development)
-* SniperAsh mode. (A special mode we have planned) - planned for v3.0     
+* SniperAsh mode. (A special mode we have planned) - planned for v3.0
+* better spectator team
+* Starting timer amount - 10s, 30s or 60s   
 
 ***
 
