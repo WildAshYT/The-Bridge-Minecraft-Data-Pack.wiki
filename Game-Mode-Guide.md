@@ -6,6 +6,6 @@ The objective of the game is to score 5 goals before any other team can. First t
 
 ## Hearts
 Similar to Classic, but when you score a goal, you steal a heart from the team (that team loses one heart and your team gains one heart).
-When a team is out of hearts, they're eliminated. First team to get to 5 goals, wins.
+When a team is out of hearts, they're eliminated. Last team standing, wins.
 
 Make sure to check out our full [Setup Guide](https://github.com/WildAshYT/The-Bridge-Minecraft-Data-Pack/wiki/Setup-Guide) and join our [Discord](https://discord.gg/aAt8ec7Vtv)
