@@ -22,4 +22,5 @@ Run `/function bridge:end`
 
 ## How do I Uninstall the datapack?
 Run /function bridge:uninstall
+
 Make sure to check out our full [Setup Guide](https://github.com/WildAshYT/The-Bridge-Minecraft-Data-Pack/wiki/Setup-Guide) and join our [Discord](https://discord.gg/aAt8ec7Vtv)
