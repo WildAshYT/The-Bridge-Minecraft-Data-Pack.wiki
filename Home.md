@@ -25,6 +25,7 @@ next go to [Setup Guide](https://github.com/WildAshYT/The-Bridge-Minecraft-Data-
 - Arrow Return
 - Spectator team
 - Height limit (you can only build up to 6 blocks from the bridge top)
+- Instant kill - when a player gets to y=60 they die. Build maps at y=70!
 
 ## Planned:
 - Build limits out to the sides
