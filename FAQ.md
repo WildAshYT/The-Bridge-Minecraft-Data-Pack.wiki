@@ -6,6 +6,9 @@ Note: running the setup command will restore your options in the main menu to th
 
 That should be it, review the update log to see what's new.
 
+## Is there a height recommended for building maps?
+YES! You must build above y=60 or under y=40 We have an instant kill system between those y's! 
+
 ## What are the different gamemodes?
 In The Bridge Data Pack there are multiple different game modes:
 
