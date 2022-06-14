@@ -19,7 +19,7 @@ When you hover over one of the options with your mouse, you will see something l
 ![image](https://user-images.githubusercontent.com/71409217/155721748-c878c169-75e6-4f2b-a9d4-f30d1296c3d4.png)
 
 
-The yes/no option will be bold when currently selected. So in this image, build mode is set to on. Make sure to set Armor stand visibility to [SHOW]
+The yes/no option will be bold when currently selected. So in this image, build mode is set to on. **Make sure to set Armor stand visibility to [SHOW]**
 
 ![image](https://user-images.githubusercontent.com/71409217/155721788-22e2780e-f4d2-41f5-af37-ec1668e83bd3.png)
 
