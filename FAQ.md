@@ -2,7 +2,7 @@
 ## How do I update The Bridge?
 
 Remove the old version of the datapack from your `datapacks` folder. Next drop the new one into it. After that run `/reload` then run `/function bridge:update`. 
-Note: running the setup command will restore your options in the main menu to the defaults!
+Note: running the setup command will restore your options in the main menu to the defaults! The update one on the other hand won't!
 
 That should be it, review the update log to see what's new.
 
