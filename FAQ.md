@@ -1,4 +1,4 @@
-#     _This Page was made for v2.0._
+#     _This Page was made for v2.1._
 ## How do I update The Bridge?
 
 Remove the old version of the datapack from your `datapacks` folder. Next drop the new one into it. After that run `/reload` then run `/function bridge:update`. 
