@@ -6,6 +6,8 @@ Make sure to [download](https://www.mediafire.com/folder/5wiz1hmmpajaq/The_Bridg
 
 Link to our Discord for support and more addons: [Discord]( https://discord.gg/MNnAMGE9UB)
 
+[Youtube tutorial ](https://www.youtube.com/watch?v=i5nW_UmI7ls&t=6s)
+
 ### Setup:
 
 Once you see the data pack in `/datapack list enabled`, you're ready to setup the map.
