@@ -19,7 +19,7 @@ Next go to [Setup Guide](https://github.com/WildAshYT/The-Bridge-Minecraft-Data-
 ### Features updated for V2.1:
 - 2 Gamemodes [Classic and Hearts](https://github.com/WildAshYT/The-Bridge-Minecraft-Data-Pack/wiki/Game-Mode-Guide/what-are-the-different-gamemodes)
 - Custom bridge length.
-- Per world game.
+- Per world game. - (18/2/23 this sems to not work like i thought it does, corentlly researching!)
 - Auto Restart (by default this is on and set to 4 players to start) - If random teams is on you'll need the needed amount to be online. If random isn't on, all needed players will need to be on a team.
 -Custom needed to start amount
 - Remember (doesn't empty the teams, by default this is off.) - isn't compatible with random teams.
